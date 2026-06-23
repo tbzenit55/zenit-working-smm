@@ -1,1 +1,0 @@
-# zenit-working-smm
